@@ -1,119 +1,64 @@
-# CAM_Dense (CPS-Net) บน Raspberry Pi 5
+# Video Violence Detection on a Raspberry Pi 5
 
-ผลวัดความเร็ว หน่วยความจำ ความถูกต้องของ output และความร้อน ของโมเดลตรวจจับความรุนแรงในวิดีโอ เมื่อรันด้วย ONNX Runtime บน CPU ของ Raspberry Pi 5
+Accuracy, model size and speed of **CPS-Net**, a video violence-detection model, running on the CPU of a Raspberry Pi 5 with ONNX Runtime.
 
-วันที่ทดลอง: 2026-12-03 | สถานะ: วัดความเร็วและความร้อนเสร็จแล้ว, **ยังไม่ได้วัด accuracy บนคลิปจริง**
+**Result:** mixed-precision INT8 quantization made the model **1.7x faster** (1030 → 619 ms per clip) and cut the file size **by half** (44.1 → 21.3 MB). Test accuracy was 88.5%, against 88.0% before quantization, which is not a significant difference.
 
-## สรุปผล
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/comparison-dark.svg">
+  <img src="assets/comparison-light.svg" alt="Accuracy, Raspberry Pi 5 latency and parameter count of five models. The values are in the table below." width="100%">
+</picture>
 
-- โมเดลหลัก **N1A fp32 ใช้ 1030 ms ต่อคลิป** ที่ 4 threads (ราว 1.0 คลิปต่อวินาที)
-- **N1A INT8 k4 ใช้ 619 ms ต่อคลิป** (ราว 1.6 คลิปต่อวินาที) เร็วกว่า fp32 ราว 1.7 เท่า และไฟล์เล็กลงราวครึ่งหนึ่ง
-- รันต่อเนื่อง 30 นาทีแล้วไม่ช้าลง (เปลี่ยนไม่ถึง 0.5%) สูงสุด 67.2°C ไม่มี throttling บน Pi ที่มีพัดลม
-- โมเดล fp32 ทุกตัวให้ output ตรงกับเครื่องหลัก
-- ยังสรุปไม่ได้ว่า INT8 ใช้แทน fp32 ได้ จนกว่าจะวัด accuracy
+## Comparison
 
-## ทำอะไรบ้าง
+| Model | Accuracy (%) | F1 (%) | Parameters (M) | File (MB) | Latency on Pi 5 (ms/clip) | Clips/s |
+|:--|--:|--:|--:|--:|--:|--:|
+| **CPS-Net, INT8 (k4)** | **88.50** | 88.61 | 8.73 | **21.3** | **619** | **1.62** |
+| CPS-Net, INT8 (k6) | 88.75 | 88.94 | 8.73 | 21.4 | 641 | 1.56 |
+| CPS-Net, FP32 | 88.00 | 88.52 | 8.73 | 44.1 | 1030 | 0.97 |
+| CPS-Net, FP32, 8 frames | 84.00 | 85.32 | 8.73 | 44.1 | 646 | 1.55 |
+| CAM-GDT, FP32 | 85.25 | 85.29 | 4.86 | 28.9 | 1141 | 0.88 |
 
-| # | การทดลอง | วิธี | ผล |
-|:--|:--|:--|:--|
-| 1 | Benchmark แบบ quick | 9 โมเดล × 1/2/4 threads × 1 รอบ, 5 ครั้งต่อรายการ (จำกัดเวลา 20 วินาที) | ผ่าน 27/27 |
-| 2 | Benchmark แบบเต็ม | 9 โมเดล × 1/2/4 threads × 3 รอบ, สูงสุด 20 ครั้งต่อรายการ (จำกัดเวลา 60 วินาที) | ผ่าน 81/81 |
-| 3 | รันต่อเนื่อง | N1A fp32 และ INT8 k4 ตัวละ 30 นาที ที่ 4 threads | ครบทั้งสองตัว |
-| 4 | Accuracy ของ INT8 บนคลิปจริง | fp32, k4 และ k6 บน test split | **ยังไม่ได้ทำ** รอข้อมูลจากเครื่องหลัก |
+k4 and k6 keep the 4 or 6 most quantization-sensitive layer groups of the encoder in FP32. k4 is the selected model; it was chosen on validation data, not on these test results.
 
-แต่ละรายการในข้อ 1-2 รันใน process แยก มีการ warm-up ก่อนจับเวลา และจะรอให้เย็นก่อนถ้า SoC ร้อนเกิน 70°C (ไม่เคยต้องรอ)
+### What the numbers show
 
-## ใส่อะไรเข้าไป (input)
+- **Quantization is the better way to save time.** INT8 (k4) and the 8-frame FP32 model are about equally fast, but INT8 scores 4.5 points higher.
+- **INT8 shifts the balance of errors.** k4 raises fewer false alarms than FP32 (25 vs 33) but misses more violent clips (21 vs 15).
+- **Fewer parameters did not mean faster.** CAM-GDT has 44% fewer parameters than CPS-Net but is 11% slower at 4 threads.
+- **Speed holds under load.** In 30 minutes of continuous inference per model (FP32 and INT8 k4), latency changed by less than 0.5%. The peak was 67 °C with a fan, without throttling.
 
-ข้อ 1-3 ใช้ **input คงที่ที่เป็น noise** จึงบอกความเร็ว ความร้อน และความตรงกันของ output ได้ แต่บอก accuracy ไม่ได้
+### Speed of published baselines
 
-| โมเดล | input | ไฟล์ ONNX (MB) |
-|:--|:--|--:|
-| N1A fp32 (CPS-Net, โมเดลหลัก) | 1 × 16 × 3 × 224 × 224 (16 เฟรม RGB) | 44.1 |
-| N1A INT8 k4 | เหมือน N1A | 21.3 |
-| N1A INT8 k6 | เหมือน N1A | 21.4 |
-| N1A 8 เฟรม fp32 | คลิปเดียวกัน โมเดลใช้ 8 เฟรม | 44.1 |
-| CAM-GDT | เหมือน N1A | 28.9 |
-| EfficientNetV2-B2 teacher | เหมือน N1A | 35.1 |
-| SepConvLSTM-M (Islam et al.) | 16 เฟรม + 15 frame differences | 1.6 |
-| Kang et al. | 16 เฟรม | 21.3 |
-| KianNet | 16 frame differences จาก 17 เฟรม | 117.3 |
+Latency on the same Pi 5. Their accuracy was not measured in this test, so they are not ranked against the models above.
 
-INT8 เป็นแบบ mixed precision: encoder เป็น INT8 ยกเว้นกลุ่มชั้นที่ไวต่อ INT8 ที่สุด 4 กลุ่ม (k4) หรือ 6 กลุ่ม (k6) ซึ่งคงไว้เป็น fp32 และ calibrate ด้วยคลิป train ของ RWF 200 คลิป
+| Model | Parameters (M) | Latency on Pi 5 (ms/clip) |
+|:--|--:|--:|
+| SepConvLSTM-M | 0.31 | 190 |
+| Kang et al. | 5.27 | 364 |
+| KianNet | 29.27 | 1788 |
 
-## เครื่องที่ใช้
+## How it was measured
 
 | | |
 |:--|:--|
-| บอร์ด | Raspberry Pi 5 Model B Rev 1.1, RAM 8 GB, มีพัดลม |
-| ระบบ | Linux 6.18.39 (aarch64), Python 3.13.5 |
-| Runtime | ONNX Runtime 1.32.0, CPUExecutionProvider |
-| CPU clock ระหว่างรันต่อเนื่อง | 2400 MHz ตลอด |
+| Hardware | Raspberry Pi 5, 8 GB, with fan; CPU only, 4 threads |
+| Software | ONNX Runtime 1.32.0, Python 3.13, 64-bit Linux |
+| Input | 16 RGB frames, 224 × 224, per clip |
+| Accuracy | RWF-2000 official validation set used as the test set: 400 clips, 200 violent and 200 non-violent |
+| Latency | Median of 3 rounds with up to 20 timed runs each, after warm-up |
 
-## ผลเป็นยังไง
+- CPS-Net FP32 and both INT8 models were scored on the Pi itself. The 8-frame model and CAM-GDT were scored on an x86 PC with the same clips.
+- On the Pi, FP32 gave the same prediction as the x86 reference on all 400 clips.
+- FP32 vs INT8 (k4): exact McNemar test, p = 0.83.
 
-### Benchmark แบบเต็ม
+## Limits
 
-ค่ากลางจาก 3 รอบ หน่วย ms ต่อคลิป น้อยกว่า = เร็วกว่า
+- One training seed (42). With 400 clips, the 95% confidence interval is about ±3 points.
+- Six test clips have identical copies in the dataset's training videos. Without them, accuracy is 87.8% (FP32), 88.3% (k4) and 88.6% (k6).
+- Latency covers the model only, not video decoding or preprocessing.
+- Parameters are counted from the exported ONNX files.
 
-| โมเดล | 1 thread | 2 threads | 4 threads | RAM สูงสุด (MB) | max logit diff |
-|:--|--:|--:|--:|--:|--:|
-| **N1A fp32 (โมเดลหลัก)** | 2359 | 1376 | **1030** | 362 | 0.0000 |
-| **N1A INT8 k4** | 1348 | 814 | **619** | 352 | 0.0472 |
-| N1A INT8 k6 | 1399 | 844 | 641 | 353 | 0.0436 |
-| N1A 8 เฟรม fp32 | 1455 | 860 | 646 | 362 | 0.0000 |
-| CAM-GDT | 2194 | 1403 | 1141 | 364 | 0.0000 |
-| EfficientNetV2-B2 teacher | 1791 | 1017 | 753 | 259 | 0.0000 |
-| SepConvLSTM-M | 313 | 208 | 190 | 168 | 0.0000 |
-| Kang et al. | 852 | 509 | 364 | 208 | 0.0000 |
-| KianNet | 5048 | 2678 | 1788 | 397 | 0.0000 |
+All values are in [`results.csv`](results.csv). Code, model weights and dataset clips are not part of this repository.
 
-- **max logit diff** คือความต่างสูงสุดของ output เทียบกับเครื่องหลัก (x86) โมเดล fp32 ควรไม่เกิน 0.01 ส่วน INT8 เทียบกับผล INT8 บน x86 ซึ่ง ARM อาจปัดเศษต่างกันได้
-- **INT8:** k4 เร็วกว่า fp32 1.75 / 1.69 / 1.66 เท่าที่ 1 / 2 / 4 threads และเร็วกว่า k6 เล็กน้อยทุกกรณี แต่ RAM แทบไม่ลด
-- **เทียบ CAM-GDT:** N1A fp32 เร็วกว่าราว 10% ที่ 4 threads แต่ช้ากว่าราว 8% ที่ 1 thread
-- **เทียบ baseline ที่ 4 threads:** N1A fp32 เร็วกว่า KianNet ราว 1.7 เท่า แต่ช้ากว่า Kang et al. และ SepConvLSTM-M
-
-### รันต่อเนื่อง 30 นาที (4 threads)
-
-| | N1A fp32 | N1A INT8 k4 |
-|:--|--:|--:|
-| จำนวนคลิป | 1748 | 2911 |
-| ค่ากลาง (ms) | 1028 | 617 |
-| p95 (ms) | 1032 | 620 |
-| ช้าสุด (ms) | 1171 | 761 |
-| 5 นาทีแรก → 5 นาทีสุดท้าย (ms) | 1029 → 1027 | 618 → 617 |
-| อุณหภูมิสูงสุด (°C) | 67.2 | 67.2 |
-| พัดลมสูงสุด (rpm) | 7058 | 7065 |
-| throttling | ไม่มี | ไม่มี |
-
-## ข้อจำกัด
-
-- วัดเฉพาะเวลาของโมเดล ไม่รวมอ่านวิดีโอ ย่อภาพ และ normalise
-- ผลความร้อนใช้กับ Pi ที่ไม่มีพัดลมไม่ได้
-- ใช้ Pi เครื่องเดียว และยังไม่ได้วัดพลังงาน
-- ยังไม่มี accuracy บน Pi
-
-## ไฟล์ใน repo
-
-| ที่ | เนื้อหา |
-|:--|:--|
-| `results/quick/` | ผล quick: ตาราง `.md`, ข้อมูลดิบ `.json`, log |
-| `results/full/` | ผลแบบเต็ม: ตาราง `.md`, ข้อมูลดิบ `.json`, log |
-| `results/sustained/` | ผลรันต่อเนื่อง และเวลาของทุกคลิป (`_clips.csv`) |
-| `scripts/bench_onnx_pi.py` | สคริปต์ benchmark ข้อ 1-2 |
-| `scripts/sustained_pi.py` | สคริปต์รันต่อเนื่อง ข้อ 3 |
-| `docs/REQUEST_TEST_DATA_TH.md` | รูปแบบข้อมูลที่ต้องใช้วัด accuracy ข้อ 4 |
-
-ไฟล์โมเดล `.onnx`, input และชุดข้อมูลไม่ได้อยู่ใน repo นี้
-
-## รันซ้ำ
-
-ต้องมีโฟลเดอร์ `pi_bench_20261202c` (มี `models/`, `ref_inputs/`, `ref_input.npy`, `ref_logits.json`) บน Raspberry Pi OS 64-bit แล้ววางสคริปต์ทั้งสองไว้ในโฟลเดอร์นั้น
-
-```bash
-python3 -m venv .venv
-.venv/bin/pip install onnxruntime==1.32.0 numpy
-.venv/bin/python bench_onnx_pi.py --quick       # ราว 4 นาที
-.venv/bin/python bench_onnx_pi.py               # ราว 40 นาที
-.venv/bin/python sustained_pi.py --minutes 30   # ราว 1 ชั่วโมง
-```
+**Dataset:** M. Cheng, K. Cai and M. Li, "RWF-2000: An Open Large Scale Video Database for Violence Detection," ICPR 2020.

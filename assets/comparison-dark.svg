@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 340" width="960" height="340" role="img" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
+<title>Accuracy, latency on Raspberry Pi 5 and parameter count of five models</title>
+<rect width="960" height="340" rx="8" fill="#1a1a19"/>
+<text x="20.0" y="32.0" font-size="17" fill="#f0efec" text-anchor="start" font-weight="600">INT8 runs 1.7x faster than FP32 with no significant accuracy change</text>
+<text x="200.0" y="62.0" font-size="13" fill="#f0efec" text-anchor="start" font-weight="600">Accuracy (%), 95% CI</text>
+<text x="200.0" y="79.0" font-size="11" fill="#c3c2b7" text-anchor="start" font-weight="400">RWF-2000, 400 test clips</text>
+<text x="470.0" y="62.0" font-size="13" fill="#f0efec" text-anchor="start" font-weight="600">Latency, ms per clip</text>
+<text x="470.0" y="79.0" font-size="11" fill="#c3c2b7" text-anchor="start" font-weight="400">Pi 5 CPU, 4 threads, lower is better</text>
+<text x="740.0" y="62.0" font-size="13" fill="#f0efec" text-anchor="start" font-weight="600">Parameters (M)</text>
+<text x="740.0" y="79.0" font-size="11" fill="#c3c2b7" text-anchor="start" font-weight="400">lower is better</text>
+<line x1="225.6" x2="225.6" y1="90" y2="286" stroke="#363532"/>
+<text x="225.6" y="302.0" font-size="11" fill="#c3c2b7" text-anchor="middle" font-weight="400">80</text>
+<line x1="289.7" x2="289.7" y1="90" y2="286" stroke="#363532"/>
+<text x="289.7" y="302.0" font-size="11" fill="#c3c2b7" text-anchor="middle" font-weight="400">85</text>
+<line x1="353.8" x2="353.8" y1="90" y2="286" stroke="#363532"/>
+<text x="353.8" y="302.0" font-size="11" fill="#c3c2b7" text-anchor="middle" font-weight="400">90</text>
+<line x1="470" x2="470" y1="90" y2="286" stroke="#363532"/>
+<line x1="740" x2="740" y1="90" y2="286" stroke="#363532"/>
+<text x="20.0" y="109.0" font-size="13" fill="#f0efec" text-anchor="start" font-weight="600">CPS-Net, INT8 (k4)</text>
+<line x1="289.7" x2="370.0" y1="104" y2="104" stroke="#3987e5" stroke-width="2" stroke-linecap="round"/><circle cx="334.5" cy="104" r="5.5" fill="#3987e5" stroke="#1a1a19" stroke-width="2"/>
+<text x="334.5" y="94.0" font-size="12" fill="#f0efec" text-anchor="middle" font-weight="600">88.50</text>
+<path d="M470 96h88.2a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-88.2z" fill="#3987e5"/>
+<text x="568.2" y="108.5" font-size="12" fill="#f0efec" text-anchor="start" font-weight="600">619</text>
+<path d="M740 96h101.0a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-101.0z" fill="#3987e5"/>
+<text x="851.0" y="108.5" font-size="12" fill="#f0efec" text-anchor="start" font-weight="600">8.73</text>
+<text x="20.0" y="149.0" font-size="13" fill="#f0efec" text-anchor="start" font-weight="400">CPS-Net, INT8 (k6)</text>
+<line x1="293.2" x2="372.8" y1="144" y2="144" stroke="#7d7b74" stroke-width="2" stroke-linecap="round"/><circle cx="337.7" cy="144" r="5.5" fill="#7d7b74" stroke="#1a1a19" stroke-width="2"/>
+<text x="337.7" y="134.0" font-size="12" fill="#f0efec" text-anchor="middle" font-weight="400">88.75</text>
+<path d="M470 136h91.5a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-91.5z" fill="#7d7b74"/>
+<text x="571.5" y="148.5" font-size="12" fill="#f0efec" text-anchor="start" font-weight="400">641</text>
+<path d="M740 136h101.0a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-101.0z" fill="#7d7b74"/>
+<text x="851.0" y="148.5" font-size="12" fill="#f0efec" text-anchor="start" font-weight="400">8.73</text>
+<text x="20.0" y="189.0" font-size="13" fill="#f0efec" text-anchor="start" font-weight="400">CPS-Net, FP32</text>
+<line x1="282.6" x2="364.4" y1="184" y2="184" stroke="#7d7b74" stroke-width="2" stroke-linecap="round"/><circle cx="328.1" cy="184" r="5.5" fill="#7d7b74" stroke="#1a1a19" stroke-width="2"/>
+<text x="328.1" y="174.0" font-size="12" fill="#f0efec" text-anchor="middle" font-weight="400">88.00</text>
+<path d="M470 176h149.5a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-149.5z" fill="#7d7b74"/>
+<text x="629.5" y="188.5" font-size="12" fill="#f0efec" text-anchor="start" font-weight="400">1,030</text>
+<path d="M740 176h101.0a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-101.0z" fill="#7d7b74"/>
+<text x="851.0" y="188.5" font-size="12" fill="#f0efec" text-anchor="start" font-weight="400">8.73</text>
+<text x="20.0" y="229.0" font-size="13" fill="#f0efec" text-anchor="start" font-weight="400">CPS-Net, FP32, 8 frames</text>
+<line x1="226.7" x2="318.7" y1="224" y2="224" stroke="#7d7b74" stroke-width="2" stroke-linecap="round"/><circle cx="276.9" cy="224" r="5.5" fill="#7d7b74" stroke="#1a1a19" stroke-width="2"/>
+<text x="276.9" y="214.0" font-size="12" fill="#f0efec" text-anchor="middle" font-weight="400">84.00</text>
+<path d="M470 216h92.2a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-92.2z" fill="#7d7b74"/>
+<text x="572.2" y="228.5" font-size="12" fill="#f0efec" text-anchor="start" font-weight="400">646</text>
+<path d="M740 216h101.0a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-101.0z" fill="#7d7b74"/>
+<text x="851.0" y="228.5" font-size="12" fill="#f0efec" text-anchor="start" font-weight="400">8.73</text>
+<text x="20.0" y="269.0" font-size="13" fill="#f0efec" text-anchor="start" font-weight="400">CAM-GDT, FP32</text>
+<line x1="244.1" x2="333.1" y1="264" y2="264" stroke="#7d7b74" stroke-width="2" stroke-linecap="round"/><circle cx="292.9" cy="264" r="5.5" fill="#7d7b74" stroke="#1a1a19" stroke-width="2"/>
+<text x="292.9" y="254.0" font-size="12" fill="#f0efec" text-anchor="middle" font-weight="400">85.25</text>
+<path d="M470 256h166.0a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-166.0z" fill="#7d7b74"/>
+<text x="646.0" y="268.5" font-size="12" fill="#f0efec" text-anchor="start" font-weight="400">1,141</text>
+<path d="M740 256h54.5a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-54.5z" fill="#7d7b74"/>
+<text x="804.5" y="268.5" font-size="12" fill="#f0efec" text-anchor="start" font-weight="400">4.86</text>
+<text x="20.0" y="326.0" font-size="11" fill="#c3c2b7" text-anchor="start" font-weight="400">Single seed (42). Bars start at zero; the accuracy axis does not. Latency excludes video decoding and preprocessing.</text>
+</svg>
