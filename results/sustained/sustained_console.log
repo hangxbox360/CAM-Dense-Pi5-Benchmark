@@ -1,0 +1,72 @@
+[13:40:57] n1a: 30 min at 4 threads
+  start temperature 47.4 C after 5 s of cooling
+n1a min 1/30: 1027 ms, 59.0 C, 2400 MHz, fan 4988, throttled 0x0
+n1a min 2/30: 1030 ms, 62.8 C, 2400 MHz, fan 5104, throttled 0x0
+n1a min 3/30: 1029 ms, 63.9 C, 2400 MHz, fan 5157, throttled 0x0
+n1a min 4/30: 1028 ms, 64.5 C, 2400 MHz, fan 5175, throttled 0x0
+n1a min 5/30: 1028 ms, 65.0 C, 2400 MHz, fan 5184, throttled 0x0
+n1a min 6/30: 1028 ms, 66.7 C, 2400 MHz, fan 5185, throttled 0x0
+n1a min 7/30: 1028 ms, 65.5 C, 2400 MHz, fan 5213, throttled 0x0
+n1a min 8/30: 1026 ms, 65.0 C, 2400 MHz, fan 6957, throttled 0x0
+n1a min 9/30: 1026 ms, 65.0 C, 2400 MHz, fan 7045, throttled 0x0
+n1a min 10/30: 1028 ms, 63.9 C, 2400 MHz, fan 5406, throttled 0x0
+n1a min 11/30: 1027 ms, 65.5 C, 2400 MHz, fan 5227, throttled 0x0
+n1a min 12/30: 1027 ms, 65.5 C, 2400 MHz, fan 5219, throttled 0x0
+n1a min 13/30: 1027 ms, 65.5 C, 2400 MHz, fan 6971, throttled 0x0
+n1a min 14/30: 1024 ms, 63.4 C, 2400 MHz, fan 5407, throttled 0x0
+n1a min 15/30: 1024 ms, 65.0 C, 2400 MHz, fan 5249, throttled 0x0
+n1a min 16/30: 1028 ms, 64.5 C, 2400 MHz, fan 6993, throttled 0x0
+n1a min 17/30: 1030 ms, 63.9 C, 2400 MHz, fan 5422, throttled 0x0
+n1a min 18/30: 1030 ms, 65.0 C, 2400 MHz, fan 5242, throttled 0x0
+n1a min 19/30: 1028 ms, 65.5 C, 2400 MHz, fan 5228, throttled 0x0
+n1a min 20/30: 1028 ms, 64.5 C, 2400 MHz, fan 6986, throttled 0x0
+n1a min 21/30: 1028 ms, 64.5 C, 2400 MHz, fan 7048, throttled 0x0
+n1a min 22/30: 1029 ms, 63.9 C, 2400 MHz, fan 5313, throttled 0x0
+n1a min 23/30: 1026 ms, 67.2 C, 2400 MHz, fan 5248, throttled 0x0
+n1a min 24/30: 1026 ms, 66.1 C, 2400 MHz, fan 5243, throttled 0x0
+n1a min 25/30: 1027 ms, 65.0 C, 2400 MHz, fan 7029, throttled 0x0
+n1a min 26/30: 1027 ms, 63.9 C, 2400 MHz, fan 7050, throttled 0x0
+n1a min 27/30: 1027 ms, 63.9 C, 2400 MHz, fan 5387, throttled 0x0
+n1a min 28/30: 1027 ms, 65.0 C, 2400 MHz, fan 5252, throttled 0x0
+n1a min 29/30: 1027 ms, 65.5 C, 2400 MHz, fan 7017, throttled 0x0
+n1a min 30/30: 1027 ms, 63.4 C, 2400 MHz, fan 7048, throttled 0x0
+[14:11:06] n1a_int8k4: 30 min at 4 threads
+  start temperature 48.0 C after 60 s of cooling
+n1a_int8k4 min 1/30: 618 ms, 62.8 C, 2400 MHz, fan 5137, throttled 0x0
+n1a_int8k4 min 2/30: 619 ms, 63.9 C, 2400 MHz, fan 5177, throttled 0x0
+n1a_int8k4 min 3/30: 619 ms, 65.5 C, 2400 MHz, fan 5218, throttled 0x0
+n1a_int8k4 min 4/30: 618 ms, 65.5 C, 2400 MHz, fan 5239, throttled 0x0
+n1a_int8k4 min 5/30: 618 ms, 66.7 C, 2400 MHz, fan 5244, throttled 0x0
+n1a_int8k4 min 6/30: 619 ms, 65.5 C, 2400 MHz, fan 7033, throttled 0x0
+n1a_int8k4 min 7/30: 618 ms, 63.9 C, 2400 MHz, fan 5432, throttled 0x0
+n1a_int8k4 min 8/30: 619 ms, 64.5 C, 2400 MHz, fan 5270, throttled 0x0
+n1a_int8k4 min 9/30: 616 ms, 62.8 C, 2400 MHz, fan 5248, throttled 0x0
+n1a_int8k4 min 10/30: 618 ms, 65.5 C, 2400 MHz, fan 5247, throttled 0x0
+n1a_int8k4 min 11/30: 616 ms, 65.0 C, 2400 MHz, fan 7048, throttled 0x0
+n1a_int8k4 min 12/30: 615 ms, 63.9 C, 2400 MHz, fan 7065, throttled 0x0
+n1a_int8k4 min 13/30: 615 ms, 65.0 C, 2400 MHz, fan 5269, throttled 0x0
+n1a_int8k4 min 14/30: 615 ms, 66.1 C, 2400 MHz, fan 5242, throttled 0x0
+n1a_int8k4 min 15/30: 615 ms, 64.5 C, 2400 MHz, fan 5245, throttled 0x0
+n1a_int8k4 min 16/30: 615 ms, 66.7 C, 2400 MHz, fan 5259, throttled 0x0
+n1a_int8k4 min 17/30: 617 ms, 66.7 C, 2400 MHz, fan 6883, throttled 0x0
+n1a_int8k4 min 18/30: 617 ms, 63.4 C, 2400 MHz, fan 7019, throttled 0x0
+n1a_int8k4 min 19/30: 617 ms, 64.5 C, 2400 MHz, fan 5281, throttled 0x0
+n1a_int8k4 min 20/30: 616 ms, 65.0 C, 2400 MHz, fan 5242, throttled 0x0
+n1a_int8k4 min 21/30: 615 ms, 65.0 C, 2400 MHz, fan 5252, throttled 0x0
+n1a_int8k4 min 22/30: 615 ms, 65.5 C, 2400 MHz, fan 5256, throttled 0x0
+n1a_int8k4 min 23/30: 615 ms, 64.5 C, 2400 MHz, fan 7057, throttled 0x0
+n1a_int8k4 min 24/30: 615 ms, 66.7 C, 2400 MHz, fan 5286, throttled 0x0
+n1a_int8k4 min 25/30: 617 ms, 65.5 C, 2400 MHz, fan 5260, throttled 0x0
+n1a_int8k4 min 26/30: 617 ms, 64.5 C, 2400 MHz, fan 7047, throttled 0x0
+n1a_int8k4 min 27/30: 618 ms, 65.5 C, 2400 MHz, fan 5298, throttled 0x0
+n1a_int8k4 min 28/30: 616 ms, 65.5 C, 2400 MHz, fan 5245, throttled 0x0
+n1a_int8k4 min 29/30: 616 ms, 66.1 C, 2400 MHz, fan 6920, throttled 0x0
+n1a_int8k4 min 30/30: 616 ms, 62.8 C, 2400 MHz, fan 5423, throttled 0x0
+# Sustained load, 30 min per model, 4 threads
+Raspberry Pi 5 Model B Rev 1.1 | Linux-6.18.39+rpt-rpi-2712-aarch64-with-glibc2.41 | ORT 1.32.0
+
+| model | clips | median ms | p95 ms | max ms | first window ms | last window ms | change | start C | max C | min MHz | max fan rpm | throttled |
+|:--|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
+| n1a | 1748 | 1028 | 1032 | 1171 | 1029 | 1027 | -0.2% | 55.6 | 67.2 | 2400 | 7058 | 0x0 |
+| n1a_int8k4 | 2911 | 617 | 620 | 761 | 618 | 617 | -0.3% | 56.2 | 67.2 | 2400 | 7065 | 0x0 |
+saved /home/pi/pi_bench_20261202c/results/pi_sustained_20261203_134057.json

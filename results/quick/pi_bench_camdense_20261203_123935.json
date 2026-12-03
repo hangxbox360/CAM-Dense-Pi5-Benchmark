@@ -1,0 +1,700 @@
+{
+ "host": "pi-6733237821",
+ "machine": "aarch64",
+ "platform": "Linux-6.18.39+rpt-rpi-2712-aarch64-with-glibc2.41",
+ "python": "3.13.5",
+ "model": "Raspberry Pi 5 Model B Rev 1.1",
+ "start": "2026-12-03 12:39:35",
+ "health_start": {
+  "temp": "temp=46.1'C",
+  "throttled": "throttled=0x0",
+  "arm_clock": "frequency(0)=1500012800"
+ },
+ "quick": true,
+ "rounds": 1,
+ "cells": {
+  "n1a@1": [
+   {
+    "ms": 2358.132291000004,
+    "p90": 2358.96701499999,
+    "n": 5,
+    "peak_mb": 361.28125,
+    "added_mb": 313.0625,
+    "max_logit_diff": 1.9669532775878906e-06,
+    "diff_vs_fp32": 1.9669532775878906e-06,
+    "file_mb": 42.06300067901611,
+    "ort": "1.32.0",
+    "round": 0,
+    "health": {
+     "temp": "temp=46.1'C",
+     "throttled": "throttled=0x0",
+     "arm_clock": "frequency(0)=2400033792"
+    }
+   }
+  ],
+  "n1a@2": [
+   {
+    "ms": 1368.9617599999906,
+    "p90": 1369.0690970000219,
+    "n": 5,
+    "peak_mb": 362.421875,
+    "added_mb": 314.1875,
+    "max_logit_diff": 1.9669532775878906e-06,
+    "diff_vs_fp32": 1.9669532775878906e-06,
+    "file_mb": 42.06300067901611,
+    "ort": "1.32.0",
+    "round": 0,
+    "health": {
+     "temp": "temp=50.5'C",
+     "throttled": "throttled=0x0",
+     "arm_clock": "frequency(0)=2400033792"
+    }
+   }
+  ],
+  "n1a@4": [
+   {
+    "ms": 1027.1256999999991,
+    "p90": 1027.4990870000238,
+    "n": 5,
+    "peak_mb": 360.0,
+    "added_mb": 311.78125,
+    "max_logit_diff": 1.9669532775878906e-06,
+    "diff_vs_fp32": 1.9669532775878906e-06,
+    "file_mb": 42.06300067901611,
+    "ort": "1.32.0",
+    "round": 0,
+    "health": {
+     "temp": "temp=47.7'C",
+     "throttled": "throttled=0x0",
+     "arm_clock": "frequency(0)=1500019456"
+    }
+   }
+  ],
+  "cam_gdt@1": [
+   {
+    "ms": 2199.1044140000326,
+    "p90": 2199.1754029999697,
+    "n": 5,
+    "peak_mb": 363.203125,
+    "added_mb": 314.984375,
+    "max_logit_diff": 3.3974647521972656e-06,
+    "diff_vs_fp32": 3.3974647521972656e-06,
+    "file_mb": 27.59584903717041,
+    "ort": "1.32.0",
+    "round": 0,
+    "health": {
+     "temp": "temp=55.4'C",
+     "throttled": "throttled=0x0",
+     "arm_clock": "frequency(0)=2400027136"
+    }
+   }
+  ],
+  "cam_gdt@2": [
+   {
+    "ms": 1391.7945900000177,
+    "p90": 1392.4235700000054,
+    "n": 5,
+    "peak_mb": 362.796875,
+    "added_mb": 314.5625,
+    "max_logit_diff": 3.3974647521972656e-06,
+    "diff_vs_fp32": 3.3974647521972656e-06,
+    "file_mb": 27.59584903717041,
+    "ort": "1.32.0",
+    "round": 0,
+    "health": {
+     "temp": "temp=53.2'C",
+     "throttled": "throttled=0x0",
+     "arm_clock": "frequency(0)=2400030464"
+    }
+   }
+  ],
+  "cam_gdt@4": [
+   {
+    "ms": 1143.2326339999577,
+    "p90": 1144.372986999997,
+    "n": 5,
+    "peak_mb": 361.921875,
+    "added_mb": 313.6875,
+    "max_logit_diff": 3.3974647521972656e-06,
+    "diff_vs_fp32": 3.3974647521972656e-06,
+    "file_mb": 27.59584903717041,
+    "ort": "1.32.0",
+    "round": 0,
+    "health": {
+     "temp": "temp=53.2'C",
+     "throttled": "throttled=0x0",
+     "arm_clock": "frequency(0)=2400027136"
+    }
+   }
+  ],
+  "teacher@1": [
+   {
+    "ms": 1790.6700770000157,
+    "p90": 1790.8125700000141,
+    "n": 5,
+    "peak_mb": 258.328125,
+    "added_mb": 210.09375,
+    "max_logit_diff": 7.82310962677002e-07,
+    "diff_vs_fp32": 7.82310962677002e-07,
+    "file_mb": 33.429179191589355,
+    "ort": "1.32.0",
+    "round": 0,
+    "health": {
+     "temp": "temp=56.5'C",
+     "throttled": "throttled=0x0",
+     "arm_clock": "frequency(0)=2400033792"
+    }
+   }
+  ],
+  "teacher@2": [
+   {
+    "ms": 1016.877490000013,
+    "p90": 1021.4867560000016,
+    "n": 5,
+    "peak_mb": 257.421875,
+    "added_mb": 209.1875,
+    "max_logit_diff": 7.82310962677002e-07,
+    "diff_vs_fp32": 7.82310962677002e-07,
+    "file_mb": 33.429179191589355,
+    "ort": "1.32.0",
+    "round": 0,
+    "health": {
+     "temp": "temp=54.3'C",
+     "throttled": "throttled=0x0",
+     "arm_clock": "frequency(0)=2400027136"
+    }
+   }
+  ],
+  "teacher@4": [
+   {
+    "ms": 753.7028699999837,
+    "p90": 753.989267999998,
+    "n": 5,
+    "peak_mb": 256.515625,
+    "added_mb": 208.296875,
+    "max_logit_diff": 7.82310962677002e-07,
+    "diff_vs_fp32": 7.82310962677002e-07,
+    "file_mb": 33.429179191589355,
+    "ort": "1.32.0",
+    "round": 0,
+    "health": {
+     "temp": "temp=55.4'C",
+     "throttled": "throttled=0x0",
+     "arm_clock": "frequency(0)=2400027136"
+    }
+   }
+  ],
+  "n1a_f8@1": [
+   {
+    "ms": 1463.3363860000372,
+    "p90": 1463.6603089999767,
+    "n": 5,
+    "peak_mb": 361.234375,
+    "added_mb": 313.0,
+    "max_logit_diff": 5.662441253662109e-07,
+    "diff_vs_fp32": 5.662441253662109e-07,
+    "file_mb": 42.05499839782715,
+    "ort": "1.32.0",
+    "round": 0,
+    "health": {
+     "temp": "temp=59.8'C",
+     "throttled": "throttled=0x0",
+     "arm_clock": "frequency(0)=2400020480"
+    }
+   }
+  ],
+  "n1a_f8@2": [
+   {
+    "ms": 862.9513189999898,
+    "p90": 863.9176920000295,
+    "n": 5,
+    "peak_mb": 360.640625,
+    "added_mb": 312.40625,
+    "max_logit_diff": 5.662441253662109e-07,
+    "diff_vs_fp32": 5.662441253662109e-07,
+    "file_mb": 42.05499839782715,
+    "ort": "1.32.0",
+    "round": 0,
+    "health": {
+     "temp": "temp=53.8'C",
+     "throttled": "throttled=0x0",
+     "arm_clock": "frequency(0)=2400030464"
+    }
+   }
+  ],
+  "n1a_f8@4": [
+   {
+    "ms": 640.8304099999782,
+    "p90": 641.0475779999842,
+    "n": 5,
+    "peak_mb": 360.890625,
+    "added_mb": 312.65625,
+    "max_logit_diff": 5.662441253662109e-07,
+    "diff_vs_fp32": 5.662441253662109e-07,
+    "file_mb": 42.05499839782715,
+    "ort": "1.32.0",
+    "round": 0,
+    "health": {
+     "temp": "temp=55.4'C",
+     "throttled": "throttled=0x0",
+     "arm_clock": "frequency(0)=2400037120"
+    }
+   }
+  ],
+  "n1a_int8k4@1": [
+   {
+    "ms": 1356.0445210000012,
+    "p90": 1356.353879999972,
+    "n": 5,
+    "peak_mb": 351.0625,
+    "added_mb": 302.84375,
+    "max_logit_diff": 0.04723025858402252,
+    "diff_vs_fp32": 0.14325907826423645,
+    "file_mb": 20.283793449401855,
+    "ort": "1.32.0",
+    "round": 0,
+    "health": {
+     "temp": "temp=58.7'C",
+     "throttled": "throttled=0x0",
+     "arm_clock": "frequency(0)=2400020480"
+    }
+   }
+  ],
+  "n1a_int8k4@2": [
+   {
+    "ms": 810.3933340000253,
+    "p90": 810.9912209999948,
+    "n": 5,
+    "peak_mb": 350.125,
+    "added_mb": 301.90625,
+    "max_logit_diff": 0.04723025858402252,
+    "diff_vs_fp32": 0.14325907826423645,
+    "file_mb": 20.283793449401855,
+    "ort": "1.32.0",
+    "round": 0,
+    "health": {
+     "temp": "temp=53.8'C",
+     "throttled": "throttled=0x0",
+     "arm_clock": "frequency(0)=2400033792"
+    }
+   }
+  ],
+  "n1a_int8k4@4": [
+   {
+    "ms": 615.9551380000039,
+    "p90": 616.0953830000153,
+    "n": 5,
+    "peak_mb": 349.21875,
+    "added_mb": 301.0,
+    "max_logit_diff": 0.04723025858402252,
+    "diff_vs_fp32": 0.14325907826423645,
+    "file_mb": 20.283793449401855,
+    "ort": "1.32.0",
+    "round": 0,
+    "health": {
+     "temp": "temp=56.5'C",
+     "throttled": "throttled=0x0",
+     "arm_clock": "frequency(0)=2400037120"
+    }
+   }
+  ],
+  "n1a_int8k6@1": [
+   {
+    "ms": 1399.4382340000016,
+    "p90": 1399.730252999973,
+    "n": 5,
+    "peak_mb": 352.625,
+    "added_mb": 304.390625,
+    "max_logit_diff": 0.043601781129837036,
+    "diff_vs_fp32": 0.17135128378868103,
+    "file_mb": 20.38449478149414,
+    "ort": "1.32.0",
+    "round": 0,
+    "health": {
+     "temp": "temp=59.8'C",
+     "throttled": "throttled=0x0",
+     "arm_clock": "frequency(0)=2400027136"
+    }
+   }
+  ],
+  "n1a_int8k6@2": [
+   {
+    "ms": 843.9444239999716,
+    "p90": 844.2943359999617,
+    "n": 5,
+    "peak_mb": 351.203125,
+    "added_mb": 302.984375,
+    "max_logit_diff": 0.043601781129837036,
+    "diff_vs_fp32": 0.17135128378868103,
+    "file_mb": 20.38449478149414,
+    "ort": "1.32.0",
+    "round": 0,
+    "health": {
+     "temp": "temp=53.8'C",
+     "throttled": "throttled=0x0",
+     "arm_clock": "frequency(0)=2400027136"
+    }
+   }
+  ],
+  "n1a_int8k6@4": [
+   {
+    "ms": 640.1706409999974,
+    "p90": 640.3833510000254,
+    "n": 5,
+    "peak_mb": 351.78125,
+    "added_mb": 303.546875,
+    "max_logit_diff": 0.043601781129837036,
+    "diff_vs_fp32": 0.17135128378868103,
+    "file_mb": 20.38449478149414,
+    "ort": "1.32.0",
+    "round": 0,
+    "health": {
+     "temp": "temp=56.0'C",
+     "throttled": "throttled=0x0",
+     "arm_clock": "frequency(0)=2400020480"
+    }
+   }
+  ],
+  "islam@1": [
+   {
+    "ms": 314.06731300000956,
+    "p90": 315.0480749999929,
+    "n": 5,
+    "peak_mb": 167.875,
+    "added_mb": 119.640625,
+    "max_logit_diff": 1.0728836059570312e-06,
+    "diff_vs_fp32": 1.0728836059570312e-06,
+    "file_mb": 1.5385866165161133,
+    "ort": "1.32.0",
+    "round": 0,
+    "health": {
+     "temp": "temp=58.2'C",
+     "throttled": "throttled=0x0",
+     "arm_clock": "frequency(0)=2400037120"
+    }
+   }
+  ],
+  "islam@2": [
+   {
+    "ms": 207.9072770000039,
+    "p90": 207.9891110000176,
+    "n": 5,
+    "peak_mb": 168.421875,
+    "added_mb": 120.1875,
+    "max_logit_diff": 1.0728836059570312e-06,
+    "diff_vs_fp32": 1.0728836059570312e-06,
+    "file_mb": 1.5385866165161133,
+    "ort": "1.32.0",
+    "round": 0,
+    "health": {
+     "temp": "temp=54.9'C",
+     "throttled": "throttled=0x0",
+     "arm_clock": "frequency(0)=2400027136"
+    }
+   }
+  ],
+  "islam@4": [
+   {
+    "ms": 187.98591000000897,
+    "p90": 188.42464700003347,
+    "n": 5,
+    "peak_mb": 168.0625,
+    "added_mb": 119.828125,
+    "max_logit_diff": 1.0728836059570312e-06,
+    "diff_vs_fp32": 1.0728836059570312e-06,
+    "file_mb": 1.5385866165161133,
+    "ort": "1.32.0",
+    "round": 0,
+    "health": {
+     "temp": "temp=56.5'C",
+     "throttled": "throttled=0x0",
+     "arm_clock": "frequency(0)=2400027136"
+    }
+   }
+  ],
+  "kang@1": [
+   {
+    "ms": 847.8943679999702,
+    "p90": 847.932768000021,
+    "n": 5,
+    "peak_mb": 206.59375,
+    "added_mb": 158.375,
+    "max_logit_diff": 1.914799213409424e-06,
+    "diff_vs_fp32": 1.914799213409424e-06,
+    "file_mb": 20.26938247680664,
+    "ort": "1.32.0",
+    "round": 0,
+    "health": {
+     "temp": "temp=56.5'C",
+     "throttled": "throttled=0x0",
+     "arm_clock": "frequency(0)=2400033792"
+    }
+   }
+  ],
+  "kang@2": [
+   {
+    "ms": 511.7890839999859,
+    "p90": 511.80867300001864,
+    "n": 5,
+    "peak_mb": 206.71875,
+    "added_mb": 158.484375,
+    "max_logit_diff": 1.914799213409424e-06,
+    "diff_vs_fp32": 1.914799213409424e-06,
+    "file_mb": 20.26938247680664,
+    "ort": "1.32.0",
+    "round": 0,
+    "health": {
+     "temp": "temp=55.4'C",
+     "throttled": "throttled=0x0",
+     "arm_clock": "frequency(0)=2400027136"
+    }
+   }
+  ],
+  "kang@4": [
+   {
+    "ms": 364.23777399994606,
+    "p90": 364.5995859999971,
+    "n": 5,
+    "peak_mb": 206.796875,
+    "added_mb": 158.5625,
+    "max_logit_diff": 1.914799213409424e-06,
+    "diff_vs_fp32": 1.914799213409424e-06,
+    "file_mb": 20.26938247680664,
+    "ort": "1.32.0",
+    "round": 0,
+    "health": {
+     "temp": "temp=55.4'C",
+     "throttled": "throttled=0x0",
+     "arm_clock": "frequency(0)=2400037120"
+    }
+   }
+  ],
+  "kiannet@1": [
+   {
+    "ms": 5055.0163784999995,
+    "p90": 5055.240100999981,
+    "n": 4,
+    "peak_mb": 397.125,
+    "added_mb": 348.890625,
+    "max_logit_diff": 1.1920928955078125e-07,
+    "diff_vs_fp32": 1.1920928955078125e-07,
+    "file_mb": 111.85088539123535,
+    "ort": "1.32.0",
+    "round": 0,
+    "health": {
+     "temp": "temp=58.7'C",
+     "throttled": "throttled=0x0",
+     "arm_clock": "frequency(0)=2400033792"
+    }
+   }
+  ],
+  "kiannet@2": [
+   {
+    "ms": 2673.508482999978,
+    "p90": 2674.473885999987,
+    "n": 5,
+    "peak_mb": 397.15625,
+    "added_mb": 348.9375,
+    "max_logit_diff": 1.1920928955078125e-07,
+    "diff_vs_fp32": 1.1920928955078125e-07,
+    "file_mb": 111.85088539123535,
+    "ort": "1.32.0",
+    "round": 0,
+    "health": {
+     "temp": "temp=55.4'C",
+     "throttled": "throttled=0x0",
+     "arm_clock": "frequency(0)=2400027136"
+    }
+   }
+  ],
+  "kiannet@4": [
+   {
+    "ms": 1794.0337150000119,
+    "p90": 1801.151964999974,
+    "n": 5,
+    "peak_mb": 397.328125,
+    "added_mb": 349.09375,
+    "max_logit_diff": 1.1920928955078125e-07,
+    "diff_vs_fp32": 1.1920928955078125e-07,
+    "file_mb": 111.85088539123535,
+    "ort": "1.32.0",
+    "round": 0,
+    "health": {
+     "temp": "temp=58.7'C",
+     "throttled": "throttled=0x0",
+     "arm_clock": "frequency(0)=2400023808"
+    }
+   }
+  ]
+ },
+ "end": "2026-12-03 12:43:54",
+ "health_end": {
+  "temp": "temp=61.5'C",
+  "throttled": "throttled=0x0",
+  "arm_clock": "frequency(0)=2400033792"
+ },
+ "summary": {
+  "n1a@1": {
+   "ms": 2358.132291000004,
+   "peak_mb": 361.28125,
+   "max_logit_diff": 1.9669532775878906e-06,
+   "rounds_ok": 1
+  },
+  "n1a@2": {
+   "ms": 1368.9617599999906,
+   "peak_mb": 362.421875,
+   "max_logit_diff": 1.9669532775878906e-06,
+   "rounds_ok": 1
+  },
+  "n1a@4": {
+   "ms": 1027.1256999999991,
+   "peak_mb": 360.0,
+   "max_logit_diff": 1.9669532775878906e-06,
+   "rounds_ok": 1
+  },
+  "cam_gdt@1": {
+   "ms": 2199.1044140000326,
+   "peak_mb": 363.203125,
+   "max_logit_diff": 3.3974647521972656e-06,
+   "rounds_ok": 1
+  },
+  "cam_gdt@2": {
+   "ms": 1391.7945900000177,
+   "peak_mb": 362.796875,
+   "max_logit_diff": 3.3974647521972656e-06,
+   "rounds_ok": 1
+  },
+  "cam_gdt@4": {
+   "ms": 1143.2326339999577,
+   "peak_mb": 361.921875,
+   "max_logit_diff": 3.3974647521972656e-06,
+   "rounds_ok": 1
+  },
+  "teacher@1": {
+   "ms": 1790.6700770000157,
+   "peak_mb": 258.328125,
+   "max_logit_diff": 7.82310962677002e-07,
+   "rounds_ok": 1
+  },
+  "teacher@2": {
+   "ms": 1016.877490000013,
+   "peak_mb": 257.421875,
+   "max_logit_diff": 7.82310962677002e-07,
+   "rounds_ok": 1
+  },
+  "teacher@4": {
+   "ms": 753.7028699999837,
+   "peak_mb": 256.515625,
+   "max_logit_diff": 7.82310962677002e-07,
+   "rounds_ok": 1
+  },
+  "n1a_f8@1": {
+   "ms": 1463.3363860000372,
+   "peak_mb": 361.234375,
+   "max_logit_diff": 5.662441253662109e-07,
+   "rounds_ok": 1
+  },
+  "n1a_f8@2": {
+   "ms": 862.9513189999898,
+   "peak_mb": 360.640625,
+   "max_logit_diff": 5.662441253662109e-07,
+   "rounds_ok": 1
+  },
+  "n1a_f8@4": {
+   "ms": 640.8304099999782,
+   "peak_mb": 360.890625,
+   "max_logit_diff": 5.662441253662109e-07,
+   "rounds_ok": 1
+  },
+  "n1a_int8k4@1": {
+   "ms": 1356.0445210000012,
+   "peak_mb": 351.0625,
+   "max_logit_diff": 0.04723025858402252,
+   "rounds_ok": 1
+  },
+  "n1a_int8k4@2": {
+   "ms": 810.3933340000253,
+   "peak_mb": 350.125,
+   "max_logit_diff": 0.04723025858402252,
+   "rounds_ok": 1
+  },
+  "n1a_int8k4@4": {
+   "ms": 615.9551380000039,
+   "peak_mb": 349.21875,
+   "max_logit_diff": 0.04723025858402252,
+   "rounds_ok": 1
+  },
+  "n1a_int8k6@1": {
+   "ms": 1399.4382340000016,
+   "peak_mb": 352.625,
+   "max_logit_diff": 0.043601781129837036,
+   "rounds_ok": 1
+  },
+  "n1a_int8k6@2": {
+   "ms": 843.9444239999716,
+   "peak_mb": 351.203125,
+   "max_logit_diff": 0.043601781129837036,
+   "rounds_ok": 1
+  },
+  "n1a_int8k6@4": {
+   "ms": 640.1706409999974,
+   "peak_mb": 351.78125,
+   "max_logit_diff": 0.043601781129837036,
+   "rounds_ok": 1
+  },
+  "islam@1": {
+   "ms": 314.06731300000956,
+   "peak_mb": 167.875,
+   "max_logit_diff": 1.0728836059570312e-06,
+   "rounds_ok": 1
+  },
+  "islam@2": {
+   "ms": 207.9072770000039,
+   "peak_mb": 168.421875,
+   "max_logit_diff": 1.0728836059570312e-06,
+   "rounds_ok": 1
+  },
+  "islam@4": {
+   "ms": 187.98591000000897,
+   "peak_mb": 168.0625,
+   "max_logit_diff": 1.0728836059570312e-06,
+   "rounds_ok": 1
+  },
+  "kang@1": {
+   "ms": 847.8943679999702,
+   "peak_mb": 206.59375,
+   "max_logit_diff": 1.914799213409424e-06,
+   "rounds_ok": 1
+  },
+  "kang@2": {
+   "ms": 511.7890839999859,
+   "peak_mb": 206.71875,
+   "max_logit_diff": 1.914799213409424e-06,
+   "rounds_ok": 1
+  },
+  "kang@4": {
+   "ms": 364.23777399994606,
+   "peak_mb": 206.796875,
+   "max_logit_diff": 1.914799213409424e-06,
+   "rounds_ok": 1
+  },
+  "kiannet@1": {
+   "ms": 5055.0163784999995,
+   "peak_mb": 397.125,
+   "max_logit_diff": 1.1920928955078125e-07,
+   "rounds_ok": 1
+  },
+  "kiannet@2": {
+   "ms": 2673.508482999978,
+   "peak_mb": 397.15625,
+   "max_logit_diff": 1.1920928955078125e-07,
+   "rounds_ok": 1
+  },
+  "kiannet@4": {
+   "ms": 1794.0337150000119,
+   "peak_mb": 397.328125,
+   "max_logit_diff": 1.1920928955078125e-07,
+   "rounds_ok": 1
+  }
+ }
+}

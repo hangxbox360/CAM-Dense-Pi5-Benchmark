@@ -1,0 +1,96 @@
+round 1/3 CAM_Dense N1A (final)        1 thr: 2353 ms (p90 2355, n 20) peak 362 MB logit diff 0.0000
+round 1/3 CAM_Dense N1A (final)        2 thr: 1382 ms (p90 1384, n 20) peak 362 MB logit diff 0.0000
+round 1/3 CAM_Dense N1A (final)        4 thr: 1033 ms (p90 1039, n 20) peak 362 MB logit diff 0.0000
+round 1/3 CAM-GDT (Ghost)              1 thr: 2202 ms (p90 2205, n 20) peak 362 MB logit diff 0.0000
+round 1/3 CAM-GDT (Ghost)              2 thr: 1393 ms (p90 1396, n 20) peak 363 MB logit diff 0.0000
+round 1/3 CAM-GDT (Ghost)              4 thr: 1148 ms (p90 1152, n 20) peak 364 MB logit diff 0.0000
+round 1/3 EfficientNetV2-B2 teacher    1 thr: 1795 ms (p90 1795, n 20) peak 258 MB logit diff 0.0000
+round 1/3 EfficientNetV2-B2 teacher    2 thr: 1018 ms (p90 1019, n 20) peak 258 MB logit diff 0.0000
+round 1/3 EfficientNetV2-B2 teacher    4 thr: 753 ms (p90 758, n 20) peak 258 MB logit diff 0.0000
+round 1/3 CAM_Dense N1A, 8 frames      1 thr: 1455 ms (p90 1456, n 20) peak 361 MB logit diff 0.0000
+round 1/3 CAM_Dense N1A, 8 frames      2 thr: 860 ms (p90 863, n 20) peak 362 MB logit diff 0.0000
+round 1/3 CAM_Dense N1A, 8 frames      4 thr: 645 ms (p90 650, n 20) peak 362 MB logit diff 0.0000
+round 1/3 N1A INT8 mixed k4            1 thr: 1347 ms (p90 1347, n 20) peak 351 MB logit diff 0.0472
+round 1/3 N1A INT8 mixed k4            2 thr: 812 ms (p90 814, n 20) peak 351 MB logit diff 0.0472
+round 1/3 N1A INT8 mixed k4            4 thr: 623 ms (p90 627, n 20) peak 351 MB logit diff 0.0472
+round 1/3 N1A INT8 mixed k6            1 thr: 1397 ms (p90 1397, n 20) peak 353 MB logit diff 0.0436
+round 1/3 N1A INT8 mixed k6            2 thr: 845 ms (p90 846, n 20) peak 352 MB logit diff 0.0436
+round 1/3 N1A INT8 mixed k6            4 thr: 641 ms (p90 646, n 20) peak 353 MB logit diff 0.0436
+round 1/3 SepConvLSTM-M (Islam et al.) 1 thr: 312 ms (p90 313, n 20) peak 168 MB logit diff 0.0000
+round 1/3 SepConvLSTM-M (Islam et al.) 2 thr: 208 ms (p90 212, n 20) peak 168 MB logit diff 0.0000
+round 1/3 SepConvLSTM-M (Islam et al.) 4 thr: 190 ms (p90 192, n 20) peak 168 MB logit diff 0.0000
+round 1/3 Kang et al.                  1 thr: 852 ms (p90 853, n 20) peak 207 MB logit diff 0.0000
+round 1/3 Kang et al.                  2 thr: 509 ms (p90 511, n 20) peak 208 MB logit diff 0.0000
+round 1/3 Kang et al.                  4 thr: 365 ms (p90 367, n 20) peak 207 MB logit diff 0.0000
+round 1/3 KianNet                      1 thr: 5041 ms (p90 5041, n 12) peak 397 MB logit diff 0.0000
+round 1/3 KianNet                      2 thr: 2699 ms (p90 2700, n 20) peak 397 MB logit diff 0.0000
+round 1/3 KianNet                      4 thr: 1788 ms (p90 1792, n 20) peak 397 MB logit diff 0.0000
+round 2/3 CAM_Dense N1A (final)        1 thr: 2359 ms (p90 2360, n 20) peak 361 MB logit diff 0.0000
+round 2/3 CAM_Dense N1A (final)        2 thr: 1376 ms (p90 1378, n 20) peak 362 MB logit diff 0.0000
+round 2/3 CAM_Dense N1A (final)        4 thr: 1030 ms (p90 1032, n 20) peak 362 MB logit diff 0.0000
+round 2/3 CAM-GDT (Ghost)              1 thr: 2190 ms (p90 2192, n 20) peak 362 MB logit diff 0.0000
+round 2/3 CAM-GDT (Ghost)              2 thr: 1404 ms (p90 1405, n 20) peak 363 MB logit diff 0.0000
+round 2/3 CAM-GDT (Ghost)              4 thr: 1141 ms (p90 1143, n 20) peak 363 MB logit diff 0.0000
+round 2/3 EfficientNetV2-B2 teacher    1 thr: 1791 ms (p90 1792, n 20) peak 258 MB logit diff 0.0000
+round 2/3 EfficientNetV2-B2 teacher    2 thr: 1017 ms (p90 1018, n 20) peak 258 MB logit diff 0.0000
+round 2/3 EfficientNetV2-B2 teacher    4 thr: 752 ms (p90 753, n 20) peak 258 MB logit diff 0.0000
+round 2/3 CAM_Dense N1A, 8 frames      1 thr: 1456 ms (p90 1457, n 20) peak 361 MB logit diff 0.0000
+round 2/3 CAM_Dense N1A, 8 frames      2 thr: 859 ms (p90 860, n 20) peak 361 MB logit diff 0.0000
+round 2/3 CAM_Dense N1A, 8 frames      4 thr: 647 ms (p90 648, n 20) peak 360 MB logit diff 0.0000
+round 2/3 N1A INT8 mixed k4            1 thr: 1348 ms (p90 1348, n 20) peak 351 MB logit diff 0.0472
+round 2/3 N1A INT8 mixed k4            2 thr: 814 ms (p90 815, n 20) peak 351 MB logit diff 0.0472
+round 2/3 N1A INT8 mixed k4            4 thr: 617 ms (p90 620, n 20) peak 350 MB logit diff 0.0472
+round 2/3 N1A INT8 mixed k6            1 thr: 1399 ms (p90 1399, n 20) peak 353 MB logit diff 0.0436
+round 2/3 N1A INT8 mixed k6            2 thr: 844 ms (p90 846, n 20) peak 352 MB logit diff 0.0436
+round 2/3 N1A INT8 mixed k6            4 thr: 637 ms (p90 639, n 20) peak 353 MB logit diff 0.0436
+round 2/3 SepConvLSTM-M (Islam et al.) 1 thr: 315 ms (p90 315, n 20) peak 168 MB logit diff 0.0000
+round 2/3 SepConvLSTM-M (Islam et al.) 2 thr: 208 ms (p90 209, n 20) peak 168 MB logit diff 0.0000
+round 2/3 SepConvLSTM-M (Islam et al.) 4 thr: 190 ms (p90 190, n 20) peak 168 MB logit diff 0.0000
+round 2/3 Kang et al.                  1 thr: 846 ms (p90 846, n 20) peak 208 MB logit diff 0.0000
+round 2/3 Kang et al.                  2 thr: 507 ms (p90 509, n 20) peak 207 MB logit diff 0.0000
+round 2/3 Kang et al.                  4 thr: 363 ms (p90 364, n 20) peak 207 MB logit diff 0.0000
+round 2/3 KianNet                      1 thr: 5052 ms (p90 5063, n 12) peak 397 MB logit diff 0.0000
+round 2/3 KianNet                      2 thr: 2678 ms (p90 2680, n 20) peak 397 MB logit diff 0.0000
+round 2/3 KianNet                      4 thr: 1796 ms (p90 1807, n 20) peak 397 MB logit diff 0.0000
+round 3/3 CAM_Dense N1A (final)        1 thr: 2359 ms (p90 2360, n 20) peak 361 MB logit diff 0.0000
+round 3/3 CAM_Dense N1A (final)        2 thr: 1373 ms (p90 1375, n 20) peak 362 MB logit diff 0.0000
+round 3/3 CAM_Dense N1A (final)        4 thr: 1028 ms (p90 1032, n 20) peak 361 MB logit diff 0.0000
+round 3/3 CAM-GDT (Ghost)              1 thr: 2194 ms (p90 2195, n 20) peak 363 MB logit diff 0.0000
+round 3/3 CAM-GDT (Ghost)              2 thr: 1403 ms (p90 1404, n 20) peak 363 MB logit diff 0.0000
+round 3/3 CAM-GDT (Ghost)              4 thr: 1140 ms (p90 1143, n 20) peak 363 MB logit diff 0.0000
+round 3/3 EfficientNetV2-B2 teacher    1 thr: 1791 ms (p90 1792, n 20) peak 258 MB logit diff 0.0000
+round 3/3 EfficientNetV2-B2 teacher    2 thr: 1017 ms (p90 1019, n 20) peak 258 MB logit diff 0.0000
+round 3/3 EfficientNetV2-B2 teacher    4 thr: 753 ms (p90 757, n 20) peak 259 MB logit diff 0.0000
+round 3/3 CAM_Dense N1A, 8 frames      1 thr: 1455 ms (p90 1457, n 20) peak 361 MB logit diff 0.0000
+round 3/3 CAM_Dense N1A, 8 frames      2 thr: 864 ms (p90 866, n 20) peak 362 MB logit diff 0.0000
+round 3/3 CAM_Dense N1A, 8 frames      4 thr: 646 ms (p90 648, n 20) peak 362 MB logit diff 0.0000
+round 3/3 N1A INT8 mixed k4            1 thr: 1351 ms (p90 1353, n 20) peak 352 MB logit diff 0.0472
+round 3/3 N1A INT8 mixed k4            2 thr: 815 ms (p90 816, n 20) peak 350 MB logit diff 0.0472
+round 3/3 N1A INT8 mixed k4            4 thr: 619 ms (p90 623, n 20) peak 350 MB logit diff 0.0472
+round 3/3 N1A INT8 mixed k6            1 thr: 1400 ms (p90 1401, n 20) peak 353 MB logit diff 0.0436
+round 3/3 N1A INT8 mixed k6            2 thr: 844 ms (p90 845, n 20) peak 352 MB logit diff 0.0436
+round 3/3 N1A INT8 mixed k6            4 thr: 642 ms (p90 643, n 20) peak 352 MB logit diff 0.0436
+round 3/3 SepConvLSTM-M (Islam et al.) 1 thr: 313 ms (p90 314, n 20) peak 168 MB logit diff 0.0000
+round 3/3 SepConvLSTM-M (Islam et al.) 2 thr: 207 ms (p90 208, n 20) peak 168 MB logit diff 0.0000
+round 3/3 SepConvLSTM-M (Islam et al.) 4 thr: 189 ms (p90 189, n 20) peak 168 MB logit diff 0.0000
+round 3/3 Kang et al.                  1 thr: 852 ms (p90 853, n 20) peak 208 MB logit diff 0.0000
+round 3/3 Kang et al.                  2 thr: 510 ms (p90 511, n 20) peak 208 MB logit diff 0.0000
+round 3/3 Kang et al.                  4 thr: 364 ms (p90 365, n 20) peak 207 MB logit diff 0.0000
+round 3/3 KianNet                      1 thr: 5048 ms (p90 5050, n 12) peak 397 MB logit diff 0.0000
+round 3/3 KianNet                      2 thr: 2678 ms (p90 2679, n 20) peak 397 MB logit diff 0.0000
+round 3/3 KianNet                      4 thr: 1773 ms (p90 1776, n 20) peak 397 MB logit diff 0.0000
+# CAM_Dense Pi benchmark 20261203_124444
+Raspberry Pi 5 Model B Rev 1.1 | Linux-6.18.39+rpt-rpi-2712-aarch64-with-glibc2.41
+
+| model | 1 thr ms | 2 thr ms | 4 thr ms | peak MB | max logit diff |
+|:--|--:|--:|--:|--:|--:|
+| CAM_Dense N1A (final) | 2359 | 1376 | 1030 | 362 | 0.0000 |
+| CAM-GDT (Ghost) | 2194 | 1403 | 1141 | 364 | 0.0000 |
+| EfficientNetV2-B2 teacher | 1791 | 1017 | 753 | 259 | 0.0000 |
+| CAM_Dense N1A, 8 frames | 1455 | 860 | 646 | 362 | 0.0000 |
+| N1A INT8 mixed k4 | 1348 | 814 | 619 | 352 | 0.0472 |
+| N1A INT8 mixed k6 | 1399 | 844 | 641 | 353 | 0.0436 |
+| SepConvLSTM-M (Islam et al.) | 313 | 208 | 190 | 168 | 0.0000 |
+| Kang et al. | 852 | 509 | 364 | 208 | 0.0000 |
+| KianNet | 5048 | 2678 | 1788 | 397 | 0.0000 |
+saved /home/pi/pi_bench_20261202c/results/pi_bench_camdense_20261203_124444.json
