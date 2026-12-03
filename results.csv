@@ -1,6 +1,10 @@
-model,accuracy_pct,ci95_low,ci95_high,f1_pct,recall_pct,params_M,onnx_file_MB,pi5_ms_1thread,pi5_ms_2threads,pi5_ms_4threads,pi5_peak_RAM_MB,accuracy_measured_on
-"CPS-Net, INT8 (k4)",88.50,85.0,91.3,88.61,89.5,8.73,21.3,1348,814,619,352,Raspberry Pi 5
-"CPS-Net, INT8 (k6)",88.75,85.3,91.5,88.94,90.5,8.73,21.4,1399,844,641,353,Raspberry Pi 5
-"CPS-Net, FP32",88.00,84.4,90.8,88.52,92.5,8.73,44.1,2359,1376,1030,362,Raspberry Pi 5
-"CPS-Net, FP32, 8 frames",84.00,80.1,87.3,85.32,93.0,8.73,44.1,1455,860,646,362,Raspberry Pi 5
-"CAM-GDT, FP32",85.25,81.4,88.4,85.29,85.5,4.86,28.9,2194,1403,1141,364,Raspberry Pi 5
+model,accuracy_pct,ci95_low,ci95_high,f1_pct,recall_pct,params_M,onnx_file_MB,pi5_ms_1thread,pi5_ms_2threads,pi5_ms_4threads,pi5_peak_RAM_MB
+"CPS-Net, INT8 (k6)",88.75,85.3,91.5,88.94,90.5,8.73,21.4,1399,844,641,353
+"CPS-Net, INT8 (k4)",88.50,85.0,91.3,88.61,89.5,8.73,21.3,1348,814,619,352
+"CPS-Net, FP32",88.00,84.4,90.8,88.52,92.5,8.73,44.1,2359,1376,1030,362
+EfficientNetV2-B2 (teacher),87.00,83.3,89.9,87.06,87.5,8.71,35.1,1791,1017,753,259
+CAM-GDT,85.25,81.4,88.4,85.29,85.5,4.86,28.9,2194,1403,1141,364
+SepConvLSTM-M,85.00,81.2,88.2,84.21,80.0,0.31,1.6,313,208,190,168
+KianNet,84.75,80.9,87.9,85.16,87.5,29.27,117.3,5048,2678,1788,397
+"CPS-Net, FP32, 8 frames",84.00,80.1,87.3,85.32,93.0,8.73,44.1,1455,860,646,362
+Kang et al.,83.25,79.3,86.6,81.74,75.0,5.27,21.3,852,509,364,208

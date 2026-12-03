@@ -1,55 +1,83 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 340" width="960" height="340" role="img" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500" width="960" height="500" role="img" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
 <title>Accuracy, latency on Raspberry Pi 5 and parameter count of five models</title>
-<rect width="960" height="340" rx="8" fill="#fcfcfb"/>
-<text x="20.0" y="32.0" font-size="17" fill="#0b0b0b" text-anchor="start" font-weight="600">INT8 runs 1.7x faster than FP32 with no significant accuracy change</text>
-<text x="200.0" y="62.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="600">Accuracy (%), 95% CI</text>
-<text x="200.0" y="79.0" font-size="11" fill="#52514e" text-anchor="start" font-weight="400">RWF-2000, 400 test clips</text>
-<text x="470.0" y="62.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="600">Latency, ms per clip</text>
-<text x="470.0" y="79.0" font-size="11" fill="#52514e" text-anchor="start" font-weight="400">Pi 5 CPU, 4 threads, lower is better</text>
-<text x="740.0" y="62.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="600">Parameters (M)</text>
-<text x="740.0" y="79.0" font-size="11" fill="#52514e" text-anchor="start" font-weight="400">lower is better</text>
-<line x1="225.6" x2="225.6" y1="90" y2="286" stroke="#e4e3df"/>
-<text x="225.6" y="302.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="400">80</text>
-<line x1="289.7" x2="289.7" y1="90" y2="286" stroke="#e4e3df"/>
-<text x="289.7" y="302.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="400">85</text>
-<line x1="353.8" x2="353.8" y1="90" y2="286" stroke="#e4e3df"/>
-<text x="353.8" y="302.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="400">90</text>
-<line x1="470" x2="470" y1="90" y2="286" stroke="#e4e3df"/>
-<line x1="740" x2="740" y1="90" y2="286" stroke="#e4e3df"/>
-<text x="20.0" y="109.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="600">CPS-Net, INT8 (k4)</text>
-<line x1="289.7" x2="370.0" y1="104" y2="104" stroke="#2a78d6" stroke-width="2" stroke-linecap="round"/><circle cx="334.5" cy="104" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
-<text x="334.5" y="94.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="600">88.50</text>
-<path d="M470 96h88.2a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-88.2z" fill="#2a78d6"/>
-<text x="568.2" y="108.5" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="600">619</text>
-<path d="M740 96h101.0a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-101.0z" fill="#2a78d6"/>
-<text x="851.0" y="108.5" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="600">8.73</text>
-<text x="20.0" y="149.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="400">CPS-Net, INT8 (k6)</text>
-<line x1="293.2" x2="372.8" y1="144" y2="144" stroke="#a3a19a" stroke-width="2" stroke-linecap="round"/><circle cx="337.7" cy="144" r="5.5" fill="#a3a19a" stroke="#fcfcfb" stroke-width="2"/>
-<text x="337.7" y="134.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="400">88.75</text>
-<path d="M470 136h91.5a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-91.5z" fill="#a3a19a"/>
-<text x="571.5" y="148.5" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="400">641</text>
-<path d="M740 136h101.0a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-101.0z" fill="#a3a19a"/>
-<text x="851.0" y="148.5" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="400">8.73</text>
+<rect width="960" height="500" rx="8" fill="#fcfcfb"/>
+<text x="20.0" y="32.0" font-size="17" fill="#0b0b0b" text-anchor="start" font-weight="600">CPS-Net scored highest; SepConvLSTM-M was fastest and smallest</text>
+<text x="215.0" y="62.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="600">Accuracy (%), 95% CI</text>
+<text x="215.0" y="79.0" font-size="11" fill="#52514e" text-anchor="start" font-weight="400">RWF-2000, 400 test clips</text>
+<text x="480.0" y="62.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="600">Latency, ms per clip</text>
+<text x="480.0" y="79.0" font-size="11" fill="#52514e" text-anchor="start" font-weight="400">Pi 5 CPU, 4 threads, lower is better</text>
+<text x="750.0" y="62.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="600">Parameters (M)</text>
+<text x="750.0" y="79.0" font-size="11" fill="#52514e" text-anchor="start" font-weight="400">lower is better</text>
+<line x1="242.3" x2="242.3" y1="90" y2="446" stroke="#e4e3df"/>
+<text x="242.3" y="462.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="400">80</text>
+<line x1="310.7" x2="310.7" y1="90" y2="446" stroke="#e4e3df"/>
+<text x="310.7" y="462.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="400">85</text>
+<line x1="379.0" x2="379.0" y1="90" y2="446" stroke="#e4e3df"/>
+<text x="379.0" y="462.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="400">90</text>
+<line x1="480" x2="480" y1="90" y2="446" stroke="#e4e3df"/>
+<line x1="750" x2="750" y1="90" y2="446" stroke="#e4e3df"/>
+<text x="20.0" y="109.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="400">CPS-Net, INT8 (k6)</text>
+<line x1="314.5" x2="399.3" y1="104" y2="104" stroke="#a3a19a" stroke-width="2" stroke-linecap="round"/><circle cx="361.9" cy="104" r="5.5" fill="#a3a19a" stroke="#fcfcfb" stroke-width="2"/>
+<text x="361.9" y="94.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="400">88.75</text>
+<path d="M480 96h56.9a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-56.9z" fill="#a3a19a"/>
+<text x="546.9" y="108.5" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="400">641</text>
+<path d="M750 96h33.3a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-33.3z" fill="#a3a19a"/>
+<text x="793.3" y="108.5" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="400">8.73</text>
+<text x="20.0" y="149.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="600">CPS-Net, INT8 (k4)</text>
+<line x1="310.7" x2="396.3" y1="144" y2="144" stroke="#2a78d6" stroke-width="2" stroke-linecap="round"/><circle cx="358.5" cy="144" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<text x="358.5" y="134.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="600">88.50</text>
+<path d="M480 136h54.9a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-54.9z" fill="#2a78d6"/>
+<text x="544.9" y="148.5" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="600">619</text>
+<path d="M750 136h33.3a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-33.3z" fill="#2a78d6"/>
+<text x="793.3" y="148.5" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="600">8.73</text>
 <text x="20.0" y="189.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="400">CPS-Net, FP32</text>
-<line x1="282.6" x2="364.4" y1="184" y2="184" stroke="#a3a19a" stroke-width="2" stroke-linecap="round"/><circle cx="328.1" cy="184" r="5.5" fill="#a3a19a" stroke="#fcfcfb" stroke-width="2"/>
-<text x="328.1" y="174.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="400">88.00</text>
-<path d="M470 176h149.5a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-149.5z" fill="#a3a19a"/>
-<text x="629.5" y="188.5" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="400">1,030</text>
-<path d="M740 176h101.0a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-101.0z" fill="#a3a19a"/>
-<text x="851.0" y="188.5" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="400">8.73</text>
-<text x="20.0" y="229.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="400">CPS-Net, FP32, 8 frames</text>
-<line x1="226.7" x2="318.7" y1="224" y2="224" stroke="#a3a19a" stroke-width="2" stroke-linecap="round"/><circle cx="276.9" cy="224" r="5.5" fill="#a3a19a" stroke="#fcfcfb" stroke-width="2"/>
-<text x="276.9" y="214.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="400">84.00</text>
-<path d="M470 216h92.2a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-92.2z" fill="#a3a19a"/>
-<text x="572.2" y="228.5" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="400">646</text>
-<path d="M740 216h101.0a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-101.0z" fill="#a3a19a"/>
-<text x="851.0" y="228.5" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="400">8.73</text>
-<text x="20.0" y="269.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="400">CAM-GDT, FP32</text>
-<line x1="244.1" x2="333.1" y1="264" y2="264" stroke="#a3a19a" stroke-width="2" stroke-linecap="round"/><circle cx="292.9" cy="264" r="5.5" fill="#a3a19a" stroke="#fcfcfb" stroke-width="2"/>
-<text x="292.9" y="254.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="400">85.25</text>
-<path d="M470 256h166.0a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-166.0z" fill="#a3a19a"/>
-<text x="646.0" y="268.5" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="400">1,141</text>
-<path d="M740 256h54.5a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-54.5z" fill="#a3a19a"/>
-<text x="804.5" y="268.5" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="400">4.86</text>
-<text x="20.0" y="326.0" font-size="11" fill="#52514e" text-anchor="start" font-weight="400">Single seed (42). Bars start at zero; the accuracy axis does not. Latency excludes video decoding and preprocessing.</text>
+<line x1="303.1" x2="390.3" y1="184" y2="184" stroke="#a3a19a" stroke-width="2" stroke-linecap="round"/><circle cx="351.7" cy="184" r="5.5" fill="#a3a19a" stroke="#fcfcfb" stroke-width="2"/>
+<text x="351.7" y="174.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="400">88.00</text>
+<path d="M480 176h93.9a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-93.9z" fill="#a3a19a"/>
+<text x="583.9" y="188.5" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="400">1,030</text>
+<path d="M750 176h33.3a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-33.3z" fill="#a3a19a"/>
+<text x="793.3" y="188.5" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="400">8.73</text>
+<text x="20.0" y="229.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="400">EfficientNetV2-B2 (teacher)</text>
+<line x1="288.1" x2="378.3" y1="224" y2="224" stroke="#a3a19a" stroke-width="2" stroke-linecap="round"/><circle cx="338.0" cy="224" r="5.5" fill="#a3a19a" stroke="#fcfcfb" stroke-width="2"/>
+<text x="338.0" y="214.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="400">87.00</text>
+<path d="M480 216h67.6a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-67.6z" fill="#a3a19a"/>
+<text x="557.6" y="228.5" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="400">753</text>
+<path d="M750 216h33.2a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-33.2z" fill="#a3a19a"/>
+<text x="793.2" y="228.5" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="400">8.71</text>
+<text x="20.0" y="269.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="400">CAM-GDT</text>
+<line x1="262.0" x2="357.0" y1="264" y2="264" stroke="#a3a19a" stroke-width="2" stroke-linecap="round"/><circle cx="314.1" cy="264" r="5.5" fill="#a3a19a" stroke="#fcfcfb" stroke-width="2"/>
+<text x="314.1" y="254.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="400">85.25</text>
+<path d="M480 256h104.5a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-104.5z" fill="#a3a19a"/>
+<text x="594.5" y="268.5" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="400">1,141</text>
+<path d="M750 256h16.8a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-16.8z" fill="#a3a19a"/>
+<text x="776.8" y="268.5" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="400">4.86</text>
+<text x="20.0" y="309.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="400">SepConvLSTM-M</text>
+<line x1="258.3" x2="353.9" y1="304" y2="304" stroke="#a3a19a" stroke-width="2" stroke-linecap="round"/><circle cx="310.7" cy="304" r="5.5" fill="#a3a19a" stroke="#fcfcfb" stroke-width="2"/>
+<text x="310.7" y="294.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="400">85.00</text>
+<path d="M480 296h14.1a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-14.1z" fill="#a3a19a"/>
+<text x="504.1" y="308.5" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="400">190</text>
+<path d="M750 296h0.5a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-0.5z" fill="#a3a19a"/>
+<text x="760.5" y="308.5" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="400">0.31</text>
+<text x="20.0" y="349.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="400">KianNet</text>
+<line x1="254.6" x2="350.9" y1="344" y2="344" stroke="#a3a19a" stroke-width="2" stroke-linecap="round"/><circle cx="307.2" cy="344" r="5.5" fill="#a3a19a" stroke="#fcfcfb" stroke-width="2"/>
+<text x="307.2" y="334.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="400">84.75</text>
+<path d="M480 336h166.0a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-166.0z" fill="#a3a19a"/>
+<text x="656.0" y="348.5" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="400">1,788</text>
+<path d="M750 336h121.0a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-121.0z" fill="#a3a19a"/>
+<text x="881.0" y="348.5" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="400">29.27</text>
+<text x="20.0" y="389.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="400">CPS-Net, FP32, 8 frames</text>
+<line x1="243.5" x2="341.6" y1="384" y2="384" stroke="#a3a19a" stroke-width="2" stroke-linecap="round"/><circle cx="297.0" cy="384" r="5.5" fill="#a3a19a" stroke="#fcfcfb" stroke-width="2"/>
+<text x="297.0" y="374.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="400">84.00</text>
+<path d="M480 376h57.4a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-57.4z" fill="#a3a19a"/>
+<text x="547.4" y="388.5" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="400">646</text>
+<path d="M750 376h33.3a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-33.3z" fill="#a3a19a"/>
+<text x="793.3" y="388.5" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="400">8.73</text>
+<text x="20.0" y="429.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="400">Kang et al.</text>
+<line x1="232.5" x2="332.4" y1="424" y2="424" stroke="#a3a19a" stroke-width="2" stroke-linecap="round"/><circle cx="286.8" cy="424" r="5.5" fill="#a3a19a" stroke="#fcfcfb" stroke-width="2"/>
+<text x="286.8" y="414.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="400">83.25</text>
+<path d="M480 416h30.6a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-30.6z" fill="#a3a19a"/>
+<text x="520.6" y="428.5" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="400">364</text>
+<path d="M750 416h18.5a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-18.5z" fill="#a3a19a"/>
+<text x="778.5" y="428.5" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="400">5.27</text>
+<text x="20.0" y="486.0" font-size="11" fill="#52514e" text-anchor="start" font-weight="400">Single seed (42). Bars start at zero; the accuracy axis does not. Latency excludes video decoding and preprocessing.</text>
 </svg>
