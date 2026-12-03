@@ -48,8 +48,8 @@ Latency on the same Pi 5. Their accuracy was not measured in this test, so they 
 | Accuracy | RWF-2000 official validation set used as the test set: 400 clips, 200 violent and 200 non-violent |
 | Latency | Median of 3 rounds with up to 20 timed runs each, after warm-up |
 
-- CPS-Net FP32 and both INT8 models were scored on the Pi itself. The 8-frame model and CAM-GDT were scored on an x86 PC with the same clips.
-- On the Pi, FP32 gave the same prediction as the x86 reference on all 400 clips.
+- All five models in the comparison were scored on the Pi itself, on the same 400 clips.
+- On the Pi, CPS-Net FP32 gave the same prediction as the x86 reference on all 400 clips.
 - FP32 vs INT8 (k4): exact McNemar test, p = 0.83.
 
 ## Limits
